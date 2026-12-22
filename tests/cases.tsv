@@ -1,0 +1,101 @@
+# module	number	exit	input (escaped)	output (escaped)
+basics	1	0		@types
+basics	2	0	9 4	sum=13 difference=5 product=36\nquotient=2 remainder=1\ncompound=13 5 36 2 1\n
+basics	3	0	-2 5	less=1 equal=0 both_positive=0 either_positive=1\n
+basics	4	0	-3.75	whole=-3 fraction=-0.75\n
+basics	5	0	7 2	integer=3 real=3.500\n
+basics	6	0	-24	value=-72 text=-72\n
+decisions	1	0	-4	NEGATIVE\n
+decisions	2	0	8 3	ternary=8 branch=8\n
+decisions	3	0	12	EVEN\n
+decisions	4	0	87	B\n
+decisions	5	0	11	NOV\n
+decisions	6	0	g	CONSONANT\n
+decisions	7	0	2000	LEAP\n
+decisions	8	0	-5 -2 -8	nested=-2 ternary=-2\n
+decisions	9	0	12 0	UNDEFINED\n
+decisions	10	0	1.0000000002 1	EQUAL\n
+decisions	11	0	6	WEEKEND\n
+decisions	12	0	* 3 4	12\n
+decisions	13	0	22 1	ELIGIBLE\n
+decisions	14	0	-7	NEGATIVE_ODD\n
+decisions	15	0	-1 1	converted=0 correct=1\n
+sequences	1	0	5 3 -2 0 3 4 -1	count=3 sum=-3\n
+sequences	2	0	4 -4 9 2 -1	count=2 sum=-2\n
+sequences	3	0	3 10 20 30 2 -4	values=10 16 30\n
+sequences	4	0	2 5 -1 4	values=5 -1 4\nsum=8\n
+containers	1	0	5 1 3 3 2 7	rises=2\ndifferences=2 0 -1 5\n
+containers	2	0	5 1 -2 1 3 -1	removed=2\nvalues=1 1 3\n
+containers	3	0	3 A B C U B	A U B C\nA U C\nC A U\n
+containers	4	0	4 box 2 bag 3 box 5 crate 1 box	quantity=7\nbag=3\nbox=7\ncrate=1\n
+containers	5	0	4 2 pack 1 sort 2 scan 2 load 2	count=3\npack\nscan\nload\n
+references	1	0	7 -2	before=7\nafter=5\n
+references	2	0	4 6	copy=10 original=4\nreference=10\n
+references	3	0	-2 8	8 -2\n
+references	4	0	17 5	quotient=3 remainder=2\n
+references	5	0	3 1 2 3 -1	0 1 2\n
+references	6	0	3 box pallet crate	pallet length=6\n
+pointers	1	0	4 8 2 -3	a=4 b=5 selected=YES\n
+pointers	2	0	5 3 0	changed=0 value=5\n
+pointers	3	0	4 9 2	first=6 fixed=6\nsecond=9 fixed=6\n
+pointers	4	0	3 4 5 6 1 99	4 99 6\n
+pointers	5	0	3 -4 -1 -7	max=-1 sum=-12\n
+pointers	6	0	4 5 8 5 2 5	index=0\n
+ownership	1	0	8 1	value=8\n
+ownership	2	0	3 7 2	5 9\n
+ownership	3	0	11 -4	value=7 released=1\n
+ownership	4	0	3 2 -3 8	sum=7 released=1\n
+ownership	5	0	-2	EMPTY\n
+ownership	6	0	42	value=42 source_empty=1\n
+ownership	7	0	P17 500	P17 grams=500\n
+ownership	8	0	-7	saved=-7 released=1\n
+ownership	9	0	3 1 2 3 4	sum=18\n
+overloads	1	0	6 1.25	integer=12 real=2.50\n
+overloads	2	0	3 9	default=21 custom=27\n
+overloads	3	0	4 A B A C	A:1\nB:1\nA:2\nUNKNOWN\n
+overloads	4	0	3	EXPRESS\n
+overloads	5	0	2 1	SENT\n
+overloads	6	0	4	total=57\n
+overloads	7	0	left 2 3	15\n
+dispatcher	1	0	4 -2 0 3 -1 6 stats count negative map abs show count even map neg	min=-2 max=3 sum=0\n2\nOK\n2 0 3 1\n2\nOK\n
+refactoring	1	0	2 9 add 7 add 8 add 7 add 9 peek take add 9 list take	OK\nOK\nDUPLICATE\nFULL\n7\n7\nOK\n8 9\n8\n
+review	1	0	10 100	cents=950\n
+review	2	0	4 1 5 -2 8 3	count=2 sum=13\n
+review	3	0	7 2 4 1	a=9 distance=5\n
+review	4	0	3 -5 0 4 2	min=-3 positive_sum=8\n
+review	5	0	sub 8 3	5\n
+review	6	0	2	outer=7 result=12\n
+review	7	0	6 2 -3 5 0 8 1	count=2 sum=7\n
+review	8	0	3	x=13 y=13 p=x\n
+review	9	0	1 3 1 -2 4	sum=6 released=1\n
+review	10	0	3 -4 -2 -9	min=-9 max=-2\n
+review	11	0	5 2 1	7\n
+review	12	0	3 1 2 3 -1	0 1 2\n
+review	13	0	2 4 5 1 9 -3	best=9\n
+basics	2	0	5 0	sum=5 difference=5 product=0\ndivision=undefined\n
+basics	5	0	1 0	undefined\n
+basics	6	2	12x	ERROR\n
+basics	4	2	nan	ERROR\n
+decisions	4	0	101	INVALID\n
+decisions	7	0	1900	COMMON\n
+decisions	7	0	2024	LEAP\n
+sequences	1	0	0 3	count=0 sum=0\n
+sequences	3	0	1 4 0 7	INVALID\n
+containers	4	2	1 box -1	ERROR\n
+references	4	0	9 0	UNDEFINED\n
+pointers	6	0	0 1	index=-1\n
+ownership	4	0	0	sum=0 released=1\n
+overloads	4	0	99	UNKNOWN\n
+overloads	7	0	ambiguous 2 3	AMBIGUOUS\n
+dispatcher	1	0	0 3 stats count even show	EMPTY\n0\nEMPTY\n
+refactoring	1	0	1 5 add 1 add 1 take add 1 list	OK\nDUPLICATE\n1\nOK\n1\n
+refactoring	1	2	2 2 add 1 add	ERROR\n
+review	10	0	0	EMPTY\n
+review	13	0	3 2 1 2	INVALID\n
+missing	1	1		UNKNOWN\n
+basics	0	1		UNKNOWN\n
+decisions	11	0	9	INVALID\n
+decisions	13	0	30 1	REGULAR\n
+decisions	12	0	/ 5 0	UNDEFINED\n
+sequences	2	0	0	count=0 sum=0\n
+containers	3	0	0 urgent urgent	urgent\nEMPTY\nEMPTY\n

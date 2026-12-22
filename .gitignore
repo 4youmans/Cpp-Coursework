@@ -1,0 +1,10 @@
+/build*/
+/out/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.user
+.vscode/
+.idea/
