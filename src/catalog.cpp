@@ -4,8 +4,8 @@
 
 namespace course {
 
-std::span<const Module> catalog() {
-    static const Module modules[] = {
+const std::vector<Module>& catalog() {
+    static const std::vector<Module> modules = {
         {"basics", "Типы, ввод и преобразования", lessons::basics()},
         {"decisions", "Условные конструкции", lessons::decisions()},
         {"sequences", "Массивы, векторы и итераторы", lessons::sequences()},

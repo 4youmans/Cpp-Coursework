@@ -56,8 +56,8 @@ void append_and_sum(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> sequences() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& sequences() {
+    static const std::vector<Exercise> tasks = {
         {"Динамический массив и порог", below_limit},
         {"Чётные значения через итератор", even_sum},
         {"Изменение элемента через указатель", pointer_edit},

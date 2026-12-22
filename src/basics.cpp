@@ -70,8 +70,8 @@ void text_conversion(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> basics() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& basics() {
+    static const std::vector<Exercise> tasks = {
         {"Размеры и значения базовых типов", fundamental_types},
         {"Арифметика и составное присваивание", arithmetic},
         {"Сравнения и логические выражения", comparisons},

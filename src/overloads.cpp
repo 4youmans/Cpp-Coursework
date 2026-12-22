@@ -109,8 +109,8 @@ void overload_choice(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> overloads() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& overloads() {
+    static const std::vector<Exercise> tasks = {
         {"Перегрузка для целых и вещественных чисел", scaled},
         {"Перегрузка с базовой ставкой", charges},
         {"Независимые локальные static-счётчики", counters},

@@ -88,8 +88,8 @@ void grouped_schedule(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> containers() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& containers() {
+    static const std::vector<Exercise> tasks = {
         {"Подсчёт соседних возрастаний", rises},
         {"Удаление отрицательных элементов итератором", erase_negative},
         {"Вставка, отмена и перенос в list", update_queue},

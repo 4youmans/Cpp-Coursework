@@ -188,8 +188,8 @@ void fixed_dispatch(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> review() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& review() {
+    static const std::vector<Exercise> tasks = {
         {"Расчёт счёта со скидкой", invoice},
         {"Сумма значений выше порога", above},
         {"Ссылка и необязательный результат", optional_result},

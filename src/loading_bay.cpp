@@ -4,7 +4,7 @@
 
 namespace course {
 AddResult LoadingBay::add(int id) {
-    if (present_.contains(id)) return AddResult::duplicate;
+    if (present_.find(id) != present_.end()) return AddResult::duplicate;
     if (queue_.size() >= capacity_) return AddResult::full;
     queue_.push_back(id);
     present_.insert(id);
@@ -50,8 +50,8 @@ void run_bay(std::istream& in, std::ostream& out) {
 }
 
 namespace lessons {
-std::span<const Exercise> refactoring() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& refactoring() {
+    static const std::vector<Exercise> tasks = {
         {"Очередь погрузки после рефакторинга", run_bay},
     };
     return tasks;

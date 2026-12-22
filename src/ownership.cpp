@@ -96,8 +96,8 @@ void owned_array(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> ownership() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& ownership() {
+    static const std::vector<Exercise> tasks = {
         {"Невладеющий указатель", borrowed},
         {"Переназначение указателя", rebind},
         {"Один объект через new и delete", raw_object},

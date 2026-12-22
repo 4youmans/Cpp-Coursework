@@ -82,8 +82,8 @@ void label_lengths(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> references() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& references() {
+    static const std::vector<Exercise> tasks = {
         {"Две ссылки на счётчик", alias},
         {"Передача по значению и по ссылке", copy_vs_reference},
         {"Обмен значений через ссылки", exchange},

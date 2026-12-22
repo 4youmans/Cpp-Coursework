@@ -75,8 +75,8 @@ void dispatch(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> dispatcher() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& dispatcher() {
+    static const std::vector<Exercise> tasks = {
         {"Диспетчер преобразований и предикатов", dispatch},
     };
     return tasks;

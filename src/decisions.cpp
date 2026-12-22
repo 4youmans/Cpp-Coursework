@@ -154,13 +154,13 @@ void signed_comparison(std::istream& in, std::ostream& out) {
     const auto x = static_cast<int>(integer(in));
     const auto y = static_cast<unsigned int>(integer(in, 0, 1'000'000));
     const bool converted = static_cast<unsigned int>(x) < y;
-    const bool correct = std::cmp_less(x, y);
+    const bool correct = x < 0 || static_cast<unsigned int>(x) < y;
     out << "converted=" << converted << " correct=" << correct << '\n';
 }
 }
 
-std::span<const Exercise> decisions() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& decisions() {
+    static const std::vector<Exercise> tasks = {
         {"Знак числа", sign},
         {"Максимум двумя способами", larger},
         {"Чётность числа", parity},

@@ -81,8 +81,8 @@ void find_position(std::istream& in, std::ostream& out) {
 }
 }
 
-std::span<const Exercise> pointers() {
-    static const Exercise tasks[] = {
+const std::vector<Exercise>& pointers() {
+    static const std::vector<Exercise> tasks = {
         {"Выбор объекта указателем", select},
         {"Необязательный указатель", nullable},
         {"Указатель на const и const-указатель", const_pointers},
